@@ -466,5 +466,3 @@ This face recognition system is perfect for:
 ## 📄 License
 
 MIT License
-#   m e d i a - p i p e - f a c e - d e t e c t i o n  
- 
